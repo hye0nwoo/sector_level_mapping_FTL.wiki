@@ -1,2 +1,3 @@
 ### VSN set,get 함수
-![.](C:\Users\민지\Desktop\OpenSSD 프로젝트)
+    set_vsn 함수
+    get_vsn 함수
